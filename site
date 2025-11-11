@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MiniklerSMP</title>
+<link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@700&display=swap" rel="stylesheet">
+<style>
+body {
+    margin:0;
+    font-family:'Comic Neue', cursive;
+    background:linear-gradient(to right,#ffe0f0,#fff6f0);
+    color:#333;
+    text-align:center;
+}
+header {
+    background:#ff99cc;
+    padding:50px 20px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+header h1 {
+    margin:0;
+    font-size:3em;
+    color:#fff;
+    text-shadow:3px 3px 5px rgba(0,0,0,0.3);
+}
+header p {
+    margin:10px 0 0;
+    font-size:1.3em;
+    color:#fff;
+}
+section {
+    padding:40px 20px;
+}
+.ip {
+    font-size:1.5em;
+    font-weight:bold;
+    margin-bottom:20px;
+    color:#ff66aa;
+}
+.buttons a {
+    display:inline-block;
+    text-decoration:none;
+    color:#fff;
+    background:#ff6699;
+    padding:15px 30px;
+    margin:10px;
+    border-radius:20px;
+    font-weight:bold;
+    transition:0.3s;
+    box-shadow:0 4px 6px rgba(0,0,0,0.2);
+}
+.buttons a:hover {background:#ff3388; transform:scale(1.1);}
+.memberships {
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+    margin-top:20px;
+}
+.membership-card {
+    background:#fff0f5;
+    padding:25px;
+    border-radius:20px;
+    width:180px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.2);
+    cursor:pointer;
+    transition:0.4s;
+}
+.membership-card:hover {
+    transform:translateY(-10px) scale(1.05);
+    box-shadow:0 8px 20px rgba(0,0,0,0.3);
+}
+.membership-card h3 {color:#ff3399; margin-bottom:10px;}
+.membership-card p {font-weight:bold; font-size:1.1em;}
+.form-container {
+    margin-top:50px;
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:30px;
+}
+.form-card {
+    background:#fff0f5;
+    padding:35px 30px;
+    border-radius:20px;
+    width:260px;
+    box-shadow:0 6px 15px rgba(0,0,0,0.2);
+    transition:0.4s;
+}
+.form-card:hover {
+    transform:translateY(-10px);
+    box-shadow:0 10px 25px rgba(0,0,0,0.3);
+}
+.form-card h3 {
+    color:#ff3399;
+    margin-bottom:20px;
+}
+.form-card input {
+    width:100%;
+    padding:12px;
+    margin-bottom:15px;
+    border-radius:12px;
+    border:1px solid #ff99cc;
+    font-size:1em;
+}
+.form-card button {
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:15px;
+    background:#ff3399;
+    color:#fff;
+    font-weight:bold;
+    cursor:pointer;
+    font-size:1.1em;
+}
+.form-card button:hover {background:#ff0066; transform:scale(1.05);}
+footer {
+    padding:25px;
+    background:#ff99cc;
+    color:#fff;
+    margin-top:40px;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>MiniklerSMP</h1>
+    <p>BU SUNUCU EĞLENCELİ BİR SMP SUNUCUSUDUR. İYİ EĞLENCELER.</p>
+</header>
+
+<section>
+    <div class="ip">Sunucu IP: Minikler-SMP.aternos.me</div>
+    <div class="buttons">
+        <a href="#memberships">Üyelikler</a>
+        <a href="tel:+905526344121">İletişim: 90+ 5526344121</a>
+    </div>
+</section>
+
+<section id="memberships">
+    <h2 style="color:#ff3399;">Üyelikler</h2>
+    <div class="memberships">
+        <div class="membership-card" onclick="window.open('https://www.papara.com/odeme/link_vip','_blank')">
+            <h3>VIP</h3>
+            <p>25 TL</p>
+        </div>
+        <div class="membership-card" onclick="window.open('https://www.papara.com/odeme/link_vipplus','_blank')">
+            <h3>VIP+</h3>
+            <p>50 TL</p>
+        </div>
+        <div class="membership-card" onclick="window.open('https://www.papara.com/odeme/link_mvip','_blank')">
+            <h3>MVIP</h3>
+            <p>100 TL</p>
+        </div>
+        <div class="membership-card" onclick="window.open('https://www.papara.com/odeme/link_mvipplus','_blank')">
+            <h3>MVIP+</h3>
+            <p>165 TL</p>
+        </div>
+        <div class="membership-card" onclick="window.open('https://www.papara.com/odeme/link_miniklervip','_blank')">
+            <h3>MiniklerVIP</h3>
+            <p>250 TL</p>
+        </div>
+        <div class="membership-card" onclick="window.open('https://www.papara.com/odeme/link_miniklervipplus','_blank')">
+            <h3>MiniklerVIP+</h3>
+            <p>380 TL</p>
+        </div>
+    </div>
+</section>
+
+<section class="form-section">
+    <h2 style="color:#ff3399;">Üye Ol / Giriş Yap</h2>
+    <div class="form-container">
+        <div class="form-card">
+            <h3>Üye Ol</h3>
+            <input type="text" placeholder="Kullanıcı Adı">
+            <input type="email" placeholder="E-posta">
+            <input type="password" placeholder="Şifre">
+            <button>Üye Ol</button>
+        </div>
+        <div class="form-card">
+            <h3>Giriş Yap</h3>
+            <input type="text" placeholder="Kullanıcı Adı veya E-posta">
+            <input type="password" placeholder="Şifre">
+            <button>Giriş Yap</button>
+        </div>
+    </div>
+</section>
+
+<footer>
+    &copy; 2025 MiniklerSMP. Tüm hakları saklıdır.
+</footer>
+
+</body>
+</html>
